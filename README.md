@@ -79,3 +79,10 @@ Primary palette:
 - Sidebar `#202B35` — navigation
 - Background `#F5F6F4` — page background
 - Emergency Red `#B9473E` · Warning Amber `#D49A37` · Success Green `#398263`
+
+
+## Environment Variables
+
+Optional variable names (see `.env.example`):
+
+- `NEXT_PUBLIC_API_URL` (optional; defaults to same-origin `/api/v1` via `next.config.ts` rewrite)
